@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="green">#4CAF50</color> <!-- Added green -->
+    <color name="casesColor">#FF9800</color> <!-- Orange -->
+    <color name="recoveredColor">#4CAF50</color> <!-- Green -->
+    <color name="criticalColor">#F44336</color> <!-- Red -->
+    <color name="activeColor">#2196F3</color> <!-- Blue -->
+    <color name="todayCasesColor">#FF5722</color> <!-- Deep Orange -->
+    <color name="totalDeathsColor">#9C27B0</color> <!-- Purple -->
+    <color name="todayDeathsColor">#D32F2F</color> <!-- Dark Red -->
+    <color name="countriesColor">#3F51B5</color> <!-- Indigo -->
+    <color name="headingColor">#03A9F4</color> <!-- Accent/heading -->
+</resources>

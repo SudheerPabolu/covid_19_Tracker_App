@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382616928582",
+    "project_id": "covid-19-49be2",
+    "storage_bucket": "covid-19-49be2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382616928582:android:10e0baccb546f0d1452547",
+        "android_client_info": {
+          "package_name": "com.example.covid_19"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe9ihSTM0hAEBiOF0Tkz-zHX6ZIt_S6w8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
